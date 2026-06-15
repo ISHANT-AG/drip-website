@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRIP</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Lottie -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+</head>
+<body>
+
+  <!-- ====== SECTION 1: NAVBAR ====== -->
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Shop</a></li>
+    </ul>
+    <div class="brand">DRIP</div>
+    <div class="nav-icons">
+      <span>👤</span>
+      <span>🛒</span>
+      <a href="#" class="buy-btn">BUY NOW</a>
+    </div>
+  </nav>
+
+  <!-- ====== SECTION 2: HERO ====== -->
+  <section class="hero">
+    <h1 class="hero-title">DRIP</h1>
+    <p class="hero-sub">Premium Stainless Steel Water Bottle</p>
+    <!-- 🖼️ IMAGE: hero.png — bottle on white/transparent bg, centered -->
+    <img src="assets/images/hero.png" alt="DRIP Bottle" class="hero-img" />
+  </section>
+
+  <!-- ====== SECTION 3: PINNED FEATURE SCROLL ====== -->
+  <section class="feature-section">
+    <div class="feature-left">
+      <div class="feature-copy copy-1">
+        <h2>Sleek</h2>
+        <p>Design</p>
+        <span>Immerse yourself in the sleek and sophisticated design of our stainless steel water bottle, featuring an engraved DRIP logo.</span>
+      </div>
+      <div class="feature-copy copy-2">
+        <h2>Long</h2>
+        <p>Lasting</p>
+        <span>Crafted with premium quality stainless steel and coupled with a rubber padding on the bottom to keep the bottle stable and clanging free.</span>
+      </div>
+      <div class="feature-copy copy-3">
+        <h2>Say Goodbye to</h2>
+        <p>Single Use Water Bottles</p>
+        <span>Our UV-C powered water bottle is not only beautiful but also environmentally friendly, helping you reduce your carbon footprint.</span>
+      </div>
+    </div>
+
+    <div class="feature-center">
+      <!-- 🖼️ IMAGE: bottle-pin.png — same bottle, will stay pinned on screen while text scrolls -->
+      <img src="assets/images/bottle-pin.png" alt="DRIP Bottle" class="pinned-bottle" />
+    </div>
+
+    <div class="feature-right">
+      <p>The perfect companion for your active lifestyle.</p>
+    </div>
+  </section>
+
+  <!-- ====== SECTION 4: DARK UVC GLOW ====== -->
+  <section class="glow-section">
+    <!-- WebGL canvas goes behind the bottle — reacts to scroll -->
+    <canvas id="glow-canvas"></canvas>
+
+    <div class="glow-content">
+      <h2>UV-C Technology</h2>
+      <p>Kills 99.9% of bacteria and viruses.<br/>Say goodbye to single use water bottles.</p>
+      <!-- 🖼️ IMAGE: bottle-glow.png — bottle with blue/purple lighting effect -->
+      <img src="assets/images/bottle-glow.png" alt="DRIP Glow" class="glow-bottle" />
+    </div>
+  </section>
+
+  <!-- ====== SECTION 5: HORIZONTAL PRODUCT SCROLL ====== -->
+  <section class="product-scroll-section">
+    <h2 class="scroll-title">Our Collection</h2>
+    <div class="product-scroll-container">
+
+      <div class="product-card">
+        <!-- 🖼️ IMAGE: card-1.png — product angle 1 or colorway 1 -->
+        <img src="assets/images/card-1.png" alt="Product 1" />
+        <h3>Classic Black</h3>
+        <p>500ml · Matte Finish</p>
+        <button>Shop Now</button>
+      </div>
+
+      <div class="product-card">
+        <!-- 🖼️ IMAGE: card-2.png — product angle 2 or colorway 2 -->
+        <img src="assets/images/card-2.png" alt="Product 2" />
+        <h3>Midnight Blue</h3>
+        <p>750ml · Glossy Finish</p>
+        <button>Shop Now</button>
+      </div>
+
+      <div class="product-card">
+        <!-- 🖼️ IMAGE: card-3.png — product angle 3 or colorway 3 -->
+        <img src="assets/images/card-3.png" alt="Product 3" />
+        <h3>Arctic White</h3>
+        <p>1L · Premium Edition</p>
+        <button>Shop Now</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== SECTION 6: LOTTIE ANIMATION ====== -->
+  <section class="lottie-section">
+    <h2>Engineered to Perfection</h2>
+    <!-- Lottie plays bottle.json animation here -->
+    <div id="lottie-container"></div>
+  </section>
+
+  <!-- ====== SECTION 7: FOOTER CTA ====== -->
+  <footer class="footer">
+    <h2>Stay Hydrated.<br/>Stay Premium.</h2>
+    <a href="#" class="cta-btn">BUY NOW</a>
+    <p class="footer-copy">© 2025 DRIP. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
